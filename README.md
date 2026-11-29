@@ -56,4 +56,5 @@ class:  A "class" kulcsszóval definiáljuk a Java osztályokat, amelyek az obje
 A rekurzió (recursion) az, amikor egy függvény saját magát hívja meg, amíg el nem ér egy megállási pontot.
 For ciklus: index, számoló alapú
 Foreach ciklus: végigmegy a lista vagy tömb elemein
+Ezeket akkor használjuk, ha ismétlődő feladatokat hajtunk végre.
 # Backend-Jegyzet
