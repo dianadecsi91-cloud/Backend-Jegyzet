@@ -53,4 +53,6 @@ static: A "static" kulcsszó azt jelzi, hogy egy metódus vagy változó osztál
 final: A "final" kulcsszó azt jelenti, hogy egy osztály nem öröklődhet más osztályok által, vagy egy változó értéke nem változhat.
 class:  A "class" kulcsszóval definiáljuk a Java osztályokat, amelyek az objektumorientált programozás alapvető építőelemei.
 
+A rekurzió (recursion) az, amikor egy függvény saját magát hívja meg, amíg el nem ér egy megállási pontot.
+
 # Backend-Jegyzet
