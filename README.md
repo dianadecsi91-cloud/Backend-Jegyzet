@@ -1,1 +1,56 @@
+Java környezet- és programnyelv: 
+
+IDE: 
+Integrált fejlesztői környezet(szoftvereszköz), amelyet fejlesztők használnak szoftverfejlesztéshez. Fordítás, hibakezelés és keresés, projektkezelés, kódszerkesztés, tesztelés, integráció,pluginok, dokoumentációkhoz való hozzárférés. Pl.Eqlipse, VS code, Intellij Idea…(Ultimate fejlettebb)
+
+A fordító (compiler) egy olyan szoftver vagy eszköz, amely a magas szintű programozási nyelven írt forráskódot átalakítja olyan alacsony szintű gépi kódra vagy köztes kódra, amelyet a számítógép vagy virtuális gép értelmezni és futtatni tud. Java forráskód lefordul alacsonyabb szintű gépi kódra vagy köztes bytecode-ra, amelyet a Java Virtuális Gép (JVM) értelmez.
+Szintaktikai hiba: elírás, a nyelv szabályait sértő kód (pl. hiányzó ;). A fordító jelzi, a program el sem indul.
+A szemantikai hiba (logikai hiba) azt jelenti: a program lefordul és lefut, de nem azt csinálja, amit szeretnél. A kód szabályos, de a jelentése (logikája) rossz.Kód helyesen van e struktúrálva és
+
+
+
+
+Memóriakezelés:  
+Java nyelvben a JVM- Java virtuális gép végzi a a memóriakezelést.
+
+Stack (verem) metódushívások és lokális változók itt kerülnek tárolásra , referenciák
+LIFO működés: a legutoljára hozzáadott elem kerül először eltávolításra.
+Metódus működése alatt élnek csak ,majd automata eltávra kerülnek.
+Metódus adatai, vissz.érték, paraméterek kitörlődnek.
+Primitív típusok és referenciák kerülnek oda.
+
+Heap (kupac) objektumokat tárol, osztályok példányai is ide jönnek létre. Ha már nincsen rájuk referencia, hivatkozás(célzás)akkor kitörlődik az objektum és tartalma.
+Osztályváltozó, lokális változó ha van rá referencia,marad ha nincsen akkor  szemétgyűjtő törli.
+
+String pool: egy speciális terület a HEAP memóriában
+Az alapértelmzetett karakterlácokat tartalmazza.String osztály segítségével karakterláncot létrehozva ellenőrzi van e már olyan string, ha nincs akkor nme hoz létre újat. Viszont ha  a new -val hozom létre, akkor mindig új string jön létre.
+Garbage collector: szemétgyűjtő automatikusan ismeri fel azokat a memóriaterületeket, amelyekre már nincsen szükség.
+
+Null referenciásokra már nincsen szükség. A referencia egy hivatkozás, amely megmondja hol van az objektum a kupacban, mint egy cím vagy egy mutató.
+my object=  new My Object();
+obj= null -> megy a szemétbe
+
+két technika, hogy hatékonyabban tudjuk kezelni az objektumokat.
+Weak referenz: objektum mar nem erősen elérhető,addig tartja életben , tehát gyenge.
+Soft referez: a szemétgyűjtő csak akkor törli ha kevés a memória.
+Segít a JVM-nek a memóriakezelésben, lehetővé teszi az objektumok automatikus felszabadításást.
+Lokális változó: olyan változó, amit egy blokkon belül hozok létre, csak ott létezik.
+Implementáslás: megvalósítás, kódban leprogramozom amit előre elterveztem.
+Resorce: fájl, hálózati kapcsolat,adatbázis-kapcsolat. Erőforrások.
+
+Try with resorce erőforrás kapcsolatot automatikusan lezárja.Try catch blokk végén.
+
+Az OutOfMemoryError azt jelenti: elfogyott a memória. A JVM nem tud több helyet adni a kupacban (heap) egy új objektumnak, még a szemétgyűjtés után sem.
+
+
+JAVA KULCSSZAVAK: 
+public: A "public" kulcsszó azt jelzi, hogy egy osztály, metódus vagy változó nyilvánosan hozzáférhető más osztályok számára.
+private: A "private" kulcsszó azt jelenti, hogy egy osztály, metódus vagy változó csak az adott osztályon belül látható, és más osztályok nem férhetnek hozzá.
+
+protected: A "protected" módosítóval ellátott elemekre csak azok a származtatott osztályok férhetnek hozzá, amelyek az adott osztályból származnak. Ez egyfajta korlátozott hozzáférést biztosít az öröklési hierarchiában.
+
+static: A "static" kulcsszó azt jelzi, hogy egy metódus vagy változó osztályszinten van definiálva, és nem szükséges az osztály példányosítása ahhoz, hogy elérhető legyen.
+final: A "final" kulcsszó azt jelenti, hogy egy osztály nem öröklődhet más osztályok által, vagy egy változó értéke nem változhat.
+class:  A "class" kulcsszóval definiáljuk a Java osztályokat, amelyek az objektumorientált programozás alapvető építőelemei.
+
 # Backend-Jegyzet
