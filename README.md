@@ -58,3 +58,61 @@ For ciklus: index, számoló alapú. kezdőérték, feltétel és egy iteráció
 Foreach ciklus: végigmegy a lista vagy tömb elemein
 Ezeket akkor használjuk, ha ismétlődő feladatokat hajtunk végre.
 # Backend-Jegyzet
+
+enum: Egy elem ami lehetővé teszi, hogy egy konstans értéket hozzunk létre. 
+Tehát minden egyes "enum" elem (tag) egy public, static és final attribútumként jelenik
+meg az "enum" típusban
+
+for: A "for" kulcsszóval ciklusokat hozhatunk létre a kódban.
+► while: A "while" kulcsszóval egy feltétel alapján ismétlődő ciklusokat
+hozhatunk létre.
+► return: A "return" kulcsszóval visszatérési értéket adhatunk meg egy
+metódusban. Void esetén nem használható return! DEEEE egy for ciklusból ki
+tud lépni, visszatérési érték nélkül! Lásd későbbi példa!
+► break: A "break" kulcsszó használata lehetővé teszi a programnak, hogy
+azonnal kilépjen a legbelső ciklusból vagy a switch utasításból. Amikor a break
+kulcsszót találja a program, a vezérlés azonnal átlép a következő utasításra a
+cikluson kívül vagy a switch utasítás után.
+► continue: A "continue" kulcsszó használata arra utasítja a programot, hogy az
+aktuális ciklusiterációt ne fejezze be, hanem térjen vissza a ciklus
+kezdetéhez, és folytassa a következő iterációt
+
+new: A "new" kulcsszóval objektumokat hozunk létre egy osztály sablonjából.
+► void: A "void" kulcsszó azt jelzi, hogy egy metódusnak nincs visszatérési értéke.
+► if: Az "if" kulcsszóval feltételes elágazásokat hozhatunk létre a kódban.
+► else if: ezt is vezérlési szerkezetben használják. Az "else if" lehetővé teszi több
+feltétel sorban történő ellenőrzését, és csak az első igaz feltételhez tartozó ág
+futtatását.
+► else: Az "else" kulcsszóval egy "if" utasítást követő alternatív elágazást
+definiálhatunk.
+
+static: A "static" kulcsszó azt jelzi, hogy egy metódus vagy.
+-kezdeti értéket kap általában
+A statikus változók hasznosak például olyan esetekben, amikor egy értéket át kellene adni
+két függvény között, de nem szeretnénk, hogy a függvények minden hívása során újra
+inicializálódjon az érték. Az ilyen változók segíthetnek az adatok megőrzésében és a
+program hatékonyabb működésében.
+
+az interfész azt mondja meg, mit kell tudnia az osztálynak,
+
+argumentum: konkrét érték a metódus hívásakor.
+Paraméter: a változó a metódus definíciójában, ahová az érték kerül
+JDK teljes telkjes fejlesztesi cosmag
+JVK futtatási környezet hogy futhasson
+JVM virtuális gép- kóddal kizárólag belül, ami kívül van arra nem tudunk ráhatni
+
+rekurzió: a függvény önmagát hívja meg
+A main a Java program belépési pontja: itt kezdődik a futás. Amikor elindítod a programot, a Java ezt a metódust keresi meg és hívja meg először.
+
+
+string tömb: mérete fix! pontos típusát és méretét meg kell előre adni.
+String osztály kezdeti értéke: null. string karakterek sorozata, karaktertömb funkcionál, main is
+ctrl lenyomásával rákattintva infót kapunk
+kezdeti értékek:
+boolean: false
+char: speckó jel
+byte short int long :0
+flat duble: tizedes pontos értékek , 0.0 a kezdő érték
+Inicializálás: kezdeti értékkel hozunk létre egy változót.
+deklarálás: nem adunk kezdeti értéket ,string name:
+
