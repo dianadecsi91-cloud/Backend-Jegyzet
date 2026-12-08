@@ -116,3 +116,60 @@ flat duble: tizedes pontos értékek , 0.0 a kezdő érték
 Inicializálás: kezdeti értékkel hozunk létre egy változót.
 deklarálás: nem adunk kezdeti értéket ,string name:
 
+Part3:
+változó: név, típus, láthatóság
+A scope (hatókör) azt jelenti, hogy egy változó hol érhető el a kódban. Ha a hatókörén kívül próbálod használni, hibát kapsz.
+ha a metóduson belül van definiálva egy név, akkor a metódus azt használja, ha nincsen vagy nincsen neki argument adva akkor a classon belüli vagyis a külső deifiniálást használja.
+Az Integer egy wrapper osztály (csomagoló osztály): az int értéket "beleteszi egy dobozba", hogy objektumként lehessen kezelni.
+Value of: valueOf() a csomagoló osztály statikus metódusa, ami a primitív értéket (vagy egy szöveget) becsomagolja egy objektum ba.
+szamot szambol ami szovegkent van atadva parseint
+
+refact extxra felhúzni pl leköveti a változásokat nem kell manuálisan
+komment: /** ---*/--oracle.com shift2*
+/* több soros komment*/
+// egysoros komment
+//TODO vmit tudsz /kell majd még itt csinálni
+
+Adattípusok: 
+byte: terjedelme: -128 – 127 ig , ha 128 akkor átfordul – 128ra. Addig tárolja csak bitben. azon kívül shortba vagy intbe.  1byte az 8bit 
+
+
+
+
+
+ 
+deklaráció nem adunk kezdeti értéket, csak létrehozom a változót, az inicializálással adok neki kezdeti értéket.Metóduson pl mainen belül nincsen alapérték,kivéve amikor üres sring de metóduson kívül van.
+
+Típus	Alapérték (csak mezőknél)
+int	0
+double	0.0
+boolean	false
+char	'\u0000' (üres karakter)
+String és más objektumok	null
+
+
+
+
+memóriakezelés pdf es java környezet atneztem illetve a legutóbbi órát félig és az azelőttit tudtam átnézni. scanner kezdem megérteni. 
+vizsgán az írásbeli gondolkodtató volt, inkább szerintem haladóbb témák voltak. sok minden volt amivel még nem is találkoztam legalább 5-6 kérdésben az írásbelin. Projektmunkában első két feladat ment simán , könnyű volt. 2feladatot el sem tudtam kezdeni, mert matekkal ilyen szinten nem foglalkoztunk metódusokban.
+else if világos, a switsch et még át kell néznem
+Metódusnál van visszatérési érték.
+psvm: static void main
+userrel interaktál: a felhasználóval komunikál a program
+ha tobb adatot kerunk be user neve eletkora stb akkor scanner = new scanner, amugy meg string name= new Scanner (system.in). nextline();
+A .formatted() Javában egy szöveg formázó metódus (Java 15-től). Egy szövegbe beilleszt értékeket a megadott helyekre.
+
+
+Main:
+A többi metódus (pl. greet) magától nem fut le, csak ha a main (vagy egy másik metódus) meghívja. A main nélkül a többi metódus nem fut le. A program belépési pontja a main. Main beszél az órai példában a felhasználóval, a greet dönt.
+
+lamdba ->case végén rövidítés
+Javaban a constructor az osztály nevével megyegyező nagybetűvel írt metódus  
+
+A static mező minden osztálynál ugynaazt az értéket mutatja ha statikus mindenki ugyanazt az értéket fogja látni. Ha statikus akkor nem kell példányosítani.
+
+amíg szó ha benne  van akkor while loop , nem for. while do while menjen e végig vagy csakkkor menjen vegig ha megfelel a feltételnek
+
+A rekurzió az, amikor egy függvény saját magát hívja meg, hogy egy nagyobb feladatot kisebb, hasonló feladatokra bontson.
+
+
