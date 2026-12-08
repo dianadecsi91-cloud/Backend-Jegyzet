@@ -150,9 +150,7 @@ String és más objektumok	null
 
 
 
-memóriakezelés pdf es java környezet atneztem illetve a legutóbbi órát félig és az azelőttit tudtam átnézni. scanner kezdem megérteni. 
-vizsgán az írásbeli gondolkodtató volt, inkább szerintem haladóbb témák voltak. sok minden volt amivel még nem is találkoztam legalább 5-6 kérdésben az írásbelin. Projektmunkában első két feladat ment simán , könnyű volt. 2feladatot el sem tudtam kezdeni, mert matekkal ilyen szinten nem foglalkoztunk metódusokban.
-else if világos, a switsch et még át kell néznem
+
 Metódusnál van visszatérési érték.
 psvm: static void main
 userrel interaktál: a felhasználóval komunikál a program
