@@ -169,5 +169,27 @@ A static mező minden osztálynál ugynaazt az értéket mutatja ha statikus min
 amíg szó ha benne  van akkor while loop , nem for. while do while menjen e végig vagy csakkkor menjen vegig ha megfelel a feltételnek
 
 A rekurzió az, amikor egy függvény saját magát hívja meg, hogy egy nagyobb feladatot kisebb, hasonló feladatokra bontson.
+length és size() Javában
+
+Mindkettő azt mondja meg, hány elem van valamiben. A különbség az, hogy min használod:
+
+Mire?	Hogyan?	Mit ad vissza?
+Tömb (array)	tomb.length (nincs zárójel)	a tömb méretét
+Szöveg (String)	szoveg.length()	a karakterek számát
+Lista, Set, Map	lista.size()	a benne lévő elemek számát
+java
+// Tömb
+int[] szamok = {10, 20, 30};
+System.out.println(szamok.length);   // 3
+
+// String
+String nev = "Anna";
+System.out.println(nev.length());    // 4
+
+// Lista
+List<String> lista = new ArrayList<>();
+lista.add("alma");
+lista.add("körte");
+System.out.println(lista.size());    // 2
 
 
