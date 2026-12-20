@@ -192,4 +192,39 @@ lista.add("alma");
 lista.add("körte");
 System.out.println(lista.size());    // 2
 
+hossz -1 utolsó indexet kapom meg
+Az utolsó elem indexe mindig eggyel kisebb: szamok[szamok.length - 1]
+
+
+for: ezzel a kulcsszóval ciklusokat hozhatunk létre
+while: egy feltétel alapján ismétlődő ciklust hohatunk létre
+return: metódusban visszatérési értéket adhatunk meg. For ciklusból a return ki fog tudni lépni visszatérési érték nélkül. Void esetén nincsen return.
+break: lehetővé teszi a programnak, hogy azonnal kilépjen a legbelső ciklusból vagy a switsből. Azonnal átlép a következő utasításra
+continue: ne fejezze be az aktuális iterációt, hanem térjen vissza a ciklus elejéhez és folytassa a következő iterációt.
+foreach: Igen, ennyi a lényeg: a for-each sorban végigmegy az összes elemen, és közvetlenül az elemet adja a kezedbe, nem az indexét.
+Ökölszabály: ha csak olvasod az elemeket, használj for-eachet. Ha kell az index vagy átírod az elemeket, akkor for i.
+Iteráció (ismétlés, bejárás)
+Az iteráció azt jelenti, hogy ugyanazt többször megismétled, például végigmész egy lista összes elemén. Egy kör = egy iteráció. Erre valók a ciklusok.
+
+i = 2;     // értékadás: i legyen 2
+i == 2;    // kérdés: i egyenlő 2-vel?  (if-ben használod)
+if (nev.equals("Anna")) { ... } szövegeket equals-sal.
+
+Print metódus kiirat, de nem tér vissza semmivel.
+
+A formatted egy String metódus, amivel egy szövegbe behelyettesítesz értékeket. A szövegben a %s jelzi a helyet, ahová az érték kerül.
+java
+String text = "Szia %s, üdv a szalonban!";
+String name = "Anna";
+
+String uzenet = text.formatted(name);
+System.out.println(uzenet);   // Szia Anna, üdv a szalonban!
+
+PART5
+
+system.in: bemenet bekér a konsolról scannerrel beolvas  std in terminál ablakra bejövő infó 
+system.out.printIn -kiír a konzolra std out
+tehat a java alapszabalya hogy az igaznal megall es a tobbit nem futtatja le ha hamis akkor addig megy amig igazat nem talall
+
+
 
